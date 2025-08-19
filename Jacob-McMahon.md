@@ -35,4 +35,5 @@ Welcome to the mcmahon-csc256-repo wiki!
 ### Comfort with Git and GitHub
 - I can push and pull comits however I'm still very much learning githubs and getting used to the layout!
 
-![My Avatar](../wiki_images/IMG_2755.png)
+![My Avatar](/wiki_images/IMG_2755.png)
+
