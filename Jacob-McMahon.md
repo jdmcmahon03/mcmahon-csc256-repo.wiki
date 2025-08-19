@@ -37,3 +37,4 @@ Welcome to the mcmahon-csc256-repo wiki!
 
 ![My Avatar](/wiki_images/IMG_2755.png)
 
+
